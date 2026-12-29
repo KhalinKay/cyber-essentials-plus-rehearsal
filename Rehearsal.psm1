@@ -189,7 +189,8 @@ function Get-DeviceRule {
                 param($d)
                 if ($d.platform -eq 'mac') { return New-Result 'Pass' 'macOS has no AutoRun.' }
                 if ($d.autoRun -eq 255) { return New-Result 'Pass' 'Off for every kind of drive.' }
-                New-Result 'Fail' 'Not turned off for every kind of drive.' 'Set NoDriveTypeAutoRun to 255 by policy.'
+                # Modern Windows asks before running anything from most drives, so this is not a certain fail.
+                New-Result 'Check' 'No policy turns it off for every kind of drive.' 'Set NoDriveTypeAutoRun to 255 by policy, or show that nothing runs without asking.'
             }
         }
     )

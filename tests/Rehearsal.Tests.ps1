@@ -85,7 +85,7 @@ Describe 'Device checks' {
         @{ id = 'password'; change = @{ passwordMin = 7 }; expected = 'Fail' }
         @{ id = 'password'; change = @{ passwordMin = 8 }; expected = 'Check' }
         @{ id = 'pin'; change = @{ pinMin = 4 }; expected = 'Fail' }
-        @{ id = 'autorun'; change = @{ autoRun = 145 }; expected = 'Fail' }
+        @{ id = 'autorun'; change = @{ autoRun = 145 }; expected = 'Check' }
         @{ id = 'accounts'; change = @{ accounts = @([pscustomobject]@{ name = 'Guest'; guest = $true; enabled = $true }) }; expected = 'Fail' }
         @{ id = 'auto-update'; change = @{ updatesOff = $true }; expected = 'Check' }
     ) {
