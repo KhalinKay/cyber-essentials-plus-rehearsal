@@ -6,7 +6,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Lint and test
         shell: pwsh
         run: |
@@ -18,7 +18,7 @@ jobs:
     # Runs the collector on a real Windows machine, in the PowerShell that comes with Windows.
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Collect
         shell: powershell
         run: |
@@ -36,7 +36,7 @@ jobs:
   mac:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Collect and rehearse
         shell: pwsh
         run: |

@@ -52,7 +52,7 @@ $signedIn = Read-Safely {
     if (-not $system.UserName) { throw 'Nobody is signed in at the screen.' }
     $sid = (New-Object Security.Principal.NTAccount $system.UserName).Translate([Security.Principal.SecurityIdentifier]).Value
     # Someone can also be an administrator through a group, which only an assessor watching the test would see.
-    [ordered]@{ name = $system.UserName; administrator = if ($null -eq $admins) { $null } else { $sid -in $admins }; adminGroups = @($admins | Where-Object { $_ -match '-512$|-519$|^S-1-12-1-' }).Count }
+    [ordered]@{ name = $system.UserName; administrator = $(if ($null -eq $admins) { $null } else { $sid -in $admins }); adminGroups = @($admins | Where-Object { $_ -match '-512$|-519$|^S-1-12-1-' }).Count }
 }
 $malware = Read-Safely {
     if ($os.ProductType -eq 1) {
@@ -73,7 +73,7 @@ $evidence = [ordered]@{
     name          = $env:COMPUTERNAME
     collected     = [datetime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ')
     elevated      = $elevated
-    kind          = if ($os.ProductType -eq 1) { 'client' } else { 'server' }
+    kind          = $(if ($os.ProductType -eq 1) { 'client' } else { 'server' })
     os            = $os.Caption
     edition       = Get-RegistryValue $version 'EditionID'
     build         = [int]$os.BuildNumber
@@ -81,8 +81,8 @@ $evidence = [ordered]@{
     firewall      = Read-Safely { @(Get-NetFirewallProfile -PolicyStore ActiveStore | ForEach-Object { [ordered]@{ name = "$($_.Name)"; enabled = "$($_.Enabled)" -eq 'True'; blocksInbound = "$($_.DefaultInboundAction)" -ne 'Allow' } }) }
     accounts      = $accounts
     signedIn      = $signedIn
-    lockoutCount  = if ($policy) { $policy.LockoutBadCount }
-    passwordMin   = if ($policy) { $policy.MinimumPasswordLength }
+    lockoutCount  = $(if ($policy) { $policy.LockoutBadCount })
+    passwordMin   = $(if ($policy) { $policy.MinimumPasswordLength })
     pinMin        = Get-RegistryValue 'SOFTWARE\Policies\Microsoft\PassportForWork\PINComplexity' 'MinimumPINLength'
     autoRun       = Get-RegistryValue 'SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer' 'NoDriveTypeAutoRun'
     malware       = $malware
