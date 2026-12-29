@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Microsoft 365",
+    "signIn": "Microsoft Entra",
+    "user": true,
+    "admin": true
+  },
+  {
+    "name": "Case management",
+    "signIn": "Microsoft Entra",
+    "user": null,
+    "admin": null
+  },
+  {
+    "name": "Payroll",
+    "signIn": "Payroll website",
+    "user": false,
+    "admin": true
+  },
+  {
+    "name": "Website hosting",
+    "signIn": "Hosting account",
+    "user": null,
+    "admin": null
+  }
+]

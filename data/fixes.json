@@ -1,0 +1,1427 @@
+{
+  "checked": "2026-12-29",
+  "sources": [
+    "https://api.msrc.microsoft.com/cvrf/v3.0/",
+    "https://endoflife.date"
+  ],
+  "windows": {
+    "client-14393": [
+      {
+        "full": 9512,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 25,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 9596,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-69950"
+      },
+      {
+        "full": 9612,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 553,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 9681,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-88235"
+      },
+      {
+        "full": 9688,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 328,
+        "score": 9.8,
+        "worst": "CVE-2026-116928"
+      },
+      {
+        "full": 9773,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 7,
+        "score": 7.8,
+        "worst": "CVE-2026-125557"
+      },
+      {
+        "full": 9782,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 319,
+        "score": 9.8,
+        "worst": "CVE-2026-132566"
+      },
+      {
+        "full": 9784,
+        "hotpatch": 0,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "client-17763": [
+      {
+        "full": 9245,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 25,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 9376,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 711,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 9487,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 390,
+        "score": 9.8,
+        "worst": "CVE-2026-112967"
+      },
+      {
+        "full": 9623,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 375,
+        "score": 9.8,
+        "worst": "CVE-2026-125570"
+      },
+      {
+        "full": 9625,
+        "hotpatch": 0,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "client-19044": [
+      {
+        "full": 7725,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 25,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 7807,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 716,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 7846,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 407,
+        "score": 9.8,
+        "worst": "CVE-2026-112967"
+      },
+      {
+        "full": 7940,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 392,
+        "score": 9.8,
+        "worst": "CVE-2026-125570"
+      },
+      {
+        "full": 7943,
+        "hotpatch": 0,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "client-19045": [
+      {
+        "full": 7725,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 25,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 7807,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 716,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 7846,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 407,
+        "score": 9.8,
+        "worst": "CVE-2026-112967"
+      },
+      {
+        "full": 7940,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 392,
+        "score": 9.8,
+        "worst": "CVE-2026-125570"
+      },
+      {
+        "full": 7943,
+        "hotpatch": 0,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "client-22631": [
+      {
+        "full": 7582,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 26,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 7652,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 775,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 7711,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 429,
+        "score": 9.8,
+        "worst": "CVE-2026-112967"
+      }
+    ],
+    "client-26100": [
+      {
+        "full": 9445,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 26,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 9711,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 810,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 0,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 1,
+        "score": 7.8,
+        "worst": "CVE-2026-95895"
+      },
+      {
+        "full": 9968,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 1,
+        "score": 8.8,
+        "worst": "CVE-2026-124226"
+      },
+      {
+        "full": 9968,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-124225"
+      },
+      {
+        "full": 9974,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 445,
+        "score": 9.8,
+        "worst": "CVE-2026-112967"
+      },
+      {
+        "full": 10229,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 3,
+        "score": 7.8,
+        "worst": "CVE-2026-135347"
+      },
+      {
+        "full": 10248,
+        "hotpatch": 10185,
+        "released": "2026-12-08",
+        "holes": 445,
+        "score": 9.8,
+        "worst": "CVE-2026-125570"
+      },
+      {
+        "full": 10251,
+        "hotpatch": 10187,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "client-26200": [
+      {
+        "full": 9445,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 26,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 9711,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 810,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 0,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 1,
+        "score": 7.8,
+        "worst": "CVE-2026-95895"
+      },
+      {
+        "full": 9968,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 1,
+        "score": 8.8,
+        "worst": "CVE-2026-124226"
+      },
+      {
+        "full": 9968,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-124225"
+      },
+      {
+        "full": 9974,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 445,
+        "score": 9.8,
+        "worst": "CVE-2026-112967"
+      },
+      {
+        "full": 10229,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 3,
+        "score": 7.8,
+        "worst": "CVE-2026-135347"
+      },
+      {
+        "full": 10248,
+        "hotpatch": 10185,
+        "released": "2026-12-08",
+        "holes": 445,
+        "score": 9.8,
+        "worst": "CVE-2026-125570"
+      },
+      {
+        "full": 10251,
+        "hotpatch": 10187,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "client-26300": [
+      {
+        "full": 9711,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 551,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 0,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 1,
+        "score": 7.8,
+        "worst": "CVE-2026-95895"
+      },
+      {
+        "full": 9968,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 1,
+        "score": 8.8,
+        "worst": "CVE-2026-124226"
+      },
+      {
+        "full": 9968,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-124225"
+      },
+      {
+        "full": 9974,
+        "hotpatch": 9911,
+        "released": "2026-11-10",
+        "holes": 445,
+        "score": 9.8,
+        "worst": "CVE-2026-112967"
+      },
+      {
+        "full": 10229,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 3,
+        "score": 7.8,
+        "worst": "CVE-2026-135347"
+      },
+      {
+        "full": 10248,
+        "hotpatch": 10185,
+        "released": "2026-12-08",
+        "holes": 445,
+        "score": 9.8,
+        "worst": "CVE-2026-125570"
+      },
+      {
+        "full": 10251,
+        "hotpatch": 10187,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "client-28000": [
+      {
+        "full": 2954,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 26,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 3231,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 796,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 3501,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 446,
+        "score": 9.8,
+        "worst": "CVE-2026-112967"
+      },
+      {
+        "full": 3779,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 446,
+        "score": 9.8,
+        "worst": "CVE-2026-125570"
+      },
+      {
+        "full": 3782,
+        "hotpatch": 0,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "server-14393": [
+      {
+        "full": 9512,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 25,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 9596,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-69950"
+      },
+      {
+        "full": 9612,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 562,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 9681,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-88235"
+      },
+      {
+        "full": 9688,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 348,
+        "score": 9.8,
+        "worst": "CVE-2026-116928"
+      },
+      {
+        "full": 9773,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 7,
+        "score": 7.8,
+        "worst": "CVE-2026-125557"
+      },
+      {
+        "full": 9782,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 344,
+        "score": 9.8,
+        "worst": "CVE-2026-122851"
+      },
+      {
+        "full": 9784,
+        "hotpatch": 0,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "server-17763": [
+      {
+        "full": 9245,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 25,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 9376,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 723,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 9487,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 399,
+        "score": 9.8,
+        "worst": "CVE-2026-116928"
+      },
+      {
+        "full": 9623,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 399,
+        "score": 9.8,
+        "worst": "CVE-2026-122851"
+      },
+      {
+        "full": 9625,
+        "hotpatch": 0,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "server-20348": [
+      {
+        "full": 5622,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 25,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 5761,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 771,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 5870,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 424,
+        "score": 9.8,
+        "worst": "CVE-2026-116928"
+      },
+      {
+        "full": 6016,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 425,
+        "score": 9.8,
+        "worst": "CVE-2026-122851"
+      },
+      {
+        "full": 6019,
+        "hotpatch": 0,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "server-26100": [
+      {
+        "full": 33438,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 25,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 33650,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 824,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      },
+      {
+        "full": 33812,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 1,
+        "score": 8.8,
+        "worst": "CVE-2026-124226"
+      },
+      {
+        "full": 33812,
+        "hotpatch": 33730,
+        "released": "2026-11-10",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-124225"
+      },
+      {
+        "full": 33822,
+        "hotpatch": 0,
+        "released": "2026-11-10",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-121681"
+      },
+      {
+        "full": 33822,
+        "hotpatch": 33730,
+        "released": "2026-11-10",
+        "holes": 450,
+        "score": 9.8,
+        "worst": "CVE-2026-116928"
+      },
+      {
+        "full": 33991,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 3,
+        "score": 7.8,
+        "worst": "CVE-2026-135347"
+      },
+      {
+        "full": 34029,
+        "hotpatch": 0,
+        "released": "2026-12-08",
+        "holes": 4,
+        "score": 7.0,
+        "worst": "CVE-2026-81965"
+      },
+      {
+        "full": 34029,
+        "hotpatch": 33917,
+        "released": "2026-12-08",
+        "holes": 459,
+        "score": 9.8,
+        "worst": "CVE-2026-122851"
+      },
+      {
+        "full": 34029,
+        "hotpatch": 33919,
+        "released": "2026-12-08",
+        "holes": 1,
+        "score": 8.2,
+        "worst": "CVE-2026-122215"
+      },
+      {
+        "full": 34034,
+        "hotpatch": 33922,
+        "released": "2026-12-10",
+        "holes": 1,
+        "score": 8.1,
+        "worst": "CVE-2026-105519"
+      }
+    ],
+    "server-9200": [
+      {
+        "full": 26349,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 7,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 26426,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-69950"
+      },
+      {
+        "full": 26434,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 459,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      }
+    ],
+    "server-9600": [
+      {
+        "full": 23398,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 7,
+        "score": 8.8,
+        "worst": "CVE-2026-69521"
+      },
+      {
+        "full": 23457,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 2,
+        "score": 7.8,
+        "worst": "CVE-2026-69950"
+      },
+      {
+        "full": 23470,
+        "hotpatch": 0,
+        "released": "2026-10-13",
+        "holes": 486,
+        "score": 9.8,
+        "worst": "CVE-2026-100202"
+      }
+    ]
+  },
+  "support": {
+    "client": [
+      {
+        "name": "11-26h2-e",
+        "ends": "2029-10-09",
+        "extendedEnds": null,
+        "latest": "10.0.26300",
+        "latestReleased": null
+      },
+      {
+        "name": "11-26h2-w",
+        "ends": "2028-10-10",
+        "extendedEnds": null,
+        "latest": "10.0.26300",
+        "latestReleased": null
+      },
+      {
+        "name": "11-26h1-e",
+        "ends": "2029-03-13",
+        "extendedEnds": null,
+        "latest": "10.0.28000",
+        "latestReleased": null
+      },
+      {
+        "name": "11-26h1-w",
+        "ends": "2028-03-14",
+        "extendedEnds": null,
+        "latest": "10.0.28000",
+        "latestReleased": null
+      },
+      {
+        "name": "11-25h2-e",
+        "ends": "2028-10-10",
+        "extendedEnds": null,
+        "latest": "10.0.26200",
+        "latestReleased": null
+      },
+      {
+        "name": "11-25h2-w",
+        "ends": "2027-10-12",
+        "extendedEnds": null,
+        "latest": "10.0.26200",
+        "latestReleased": null
+      },
+      {
+        "name": "11-24h2-iot-lts",
+        "ends": "2034-10-10",
+        "extendedEnds": null,
+        "latest": "10.0.26100",
+        "latestReleased": null
+      },
+      {
+        "name": "11-24h2-e-lts",
+        "ends": "2029-10-09",
+        "extendedEnds": null,
+        "latest": "10.0.26100",
+        "latestReleased": null
+      },
+      {
+        "name": "11-24h2-e",
+        "ends": "2027-10-12",
+        "extendedEnds": null,
+        "latest": "10.0.26100",
+        "latestReleased": null
+      },
+      {
+        "name": "11-24h2-w",
+        "ends": "2026-10-13",
+        "extendedEnds": null,
+        "latest": "10.0.26100",
+        "latestReleased": null
+      },
+      {
+        "name": "11-23h2-e",
+        "ends": "2026-11-10",
+        "extendedEnds": null,
+        "latest": "10.0.22631",
+        "latestReleased": null
+      },
+      {
+        "name": "11-23h2-w",
+        "ends": "2025-11-11",
+        "extendedEnds": null,
+        "latest": "10.0.22631",
+        "latestReleased": null
+      },
+      {
+        "name": "10-22h2",
+        "ends": "2025-10-14",
+        "extendedEnds": "2028-10-10",
+        "latest": "10.0.19045",
+        "latestReleased": null
+      },
+      {
+        "name": "11-22h2-e",
+        "ends": "2025-10-14",
+        "extendedEnds": null,
+        "latest": "10.0.22621",
+        "latestReleased": null
+      },
+      {
+        "name": "11-22h2-w",
+        "ends": "2024-10-08",
+        "extendedEnds": null,
+        "latest": "10.0.22621",
+        "latestReleased": null
+      },
+      {
+        "name": "10-21h2-iot-lts",
+        "ends": "2032-01-13",
+        "extendedEnds": null,
+        "latest": "10.0.19044",
+        "latestReleased": null
+      },
+      {
+        "name": "10-21h2-e-lts",
+        "ends": "2027-01-12",
+        "extendedEnds": "2030-01-08",
+        "latest": "10.0.19044",
+        "latestReleased": null
+      },
+      {
+        "name": "10-21h2-e",
+        "ends": "2024-06-11",
+        "extendedEnds": null,
+        "latest": "10.0.19044",
+        "latestReleased": null
+      },
+      {
+        "name": "10-21h2-w",
+        "ends": "2023-06-13",
+        "extendedEnds": null,
+        "latest": "10.0.19044",
+        "latestReleased": null
+      },
+      {
+        "name": "11-21h2-e",
+        "ends": "2024-10-08",
+        "extendedEnds": null,
+        "latest": "10.0.22000",
+        "latestReleased": null
+      },
+      {
+        "name": "11-21h2-w",
+        "ends": "2023-10-10",
+        "extendedEnds": null,
+        "latest": "10.0.22000",
+        "latestReleased": null
+      },
+      {
+        "name": "10-21h1",
+        "ends": "2022-12-13",
+        "extendedEnds": null,
+        "latest": "10.0.19043",
+        "latestReleased": null
+      },
+      {
+        "name": "10-20h2-e",
+        "ends": "2023-05-09",
+        "extendedEnds": null,
+        "latest": "10.0.19042",
+        "latestReleased": null
+      },
+      {
+        "name": "10-20h2-w",
+        "ends": "2022-05-10",
+        "extendedEnds": null,
+        "latest": "10.0.19042",
+        "latestReleased": null
+      },
+      {
+        "name": "10-2004",
+        "ends": "2021-12-14",
+        "extendedEnds": null,
+        "latest": "10.0.19041",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1909-e",
+        "ends": "2022-05-10",
+        "extendedEnds": null,
+        "latest": "10.0.18363",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1909-w",
+        "ends": "2021-05-11",
+        "extendedEnds": null,
+        "latest": "10.0.18363",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1903",
+        "ends": "2020-12-08",
+        "extendedEnds": null,
+        "latest": "10.0.18362",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1809-e-lts",
+        "ends": "2029-01-09",
+        "extendedEnds": null,
+        "latest": "10.0.17763",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1809-e",
+        "ends": "2021-05-11",
+        "extendedEnds": null,
+        "latest": "10.0.17763",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1809-w",
+        "ends": "2020-11-10",
+        "extendedEnds": null,
+        "latest": "10.0.17763",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1803-e",
+        "ends": "2021-05-11",
+        "extendedEnds": null,
+        "latest": "10.0.17134",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1803-w",
+        "ends": "2019-11-12",
+        "extendedEnds": null,
+        "latest": "10.0.17134",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1709-e",
+        "ends": "2020-10-13",
+        "extendedEnds": null,
+        "latest": "10.0.16299",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1709-w",
+        "ends": "2019-04-09",
+        "extendedEnds": null,
+        "latest": "10.0.16299",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1703-e",
+        "ends": "2019-10-08",
+        "extendedEnds": null,
+        "latest": "10.0.15063",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1703-w",
+        "ends": "2018-10-09",
+        "extendedEnds": null,
+        "latest": "10.0.15063",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1607-e-lts",
+        "ends": "2026-10-13",
+        "extendedEnds": "2029-10-09",
+        "latest": "10.0.14393",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1607-e",
+        "ends": "2019-04-09",
+        "extendedEnds": null,
+        "latest": "10.0.14393",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1607-w",
+        "ends": "2018-04-10",
+        "extendedEnds": null,
+        "latest": "10.0.14393",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1511",
+        "ends": "2017-10-10",
+        "extendedEnds": null,
+        "latest": "10.0.10586",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1507-e-lts",
+        "ends": "2025-10-14",
+        "extendedEnds": null,
+        "latest": "10.0.10240",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1507",
+        "ends": "2017-05-09",
+        "extendedEnds": null,
+        "latest": "10.0.10240",
+        "latestReleased": null
+      },
+      {
+        "name": "10-1507-iot",
+        "ends": "2020-11-10",
+        "extendedEnds": null,
+        "latest": "10.0.10240",
+        "latestReleased": null
+      },
+      {
+        "name": "8.1",
+        "ends": "2023-01-10",
+        "extendedEnds": null,
+        "latest": "6.3.9600",
+        "latestReleased": null
+      },
+      {
+        "name": "8",
+        "ends": "2016-01-12",
+        "extendedEnds": null,
+        "latest": "6.2.9200",
+        "latestReleased": null
+      },
+      {
+        "name": "7-sp1",
+        "ends": "2020-01-14",
+        "extendedEnds": null,
+        "latest": "6.1.7601",
+        "latestReleased": null
+      },
+      {
+        "name": "6-sp2",
+        "ends": "2017-04-11",
+        "extendedEnds": null,
+        "latest": "6.0.6002",
+        "latestReleased": null
+      },
+      {
+        "name": "5-sp3",
+        "ends": "2014-04-08",
+        "extendedEnds": null,
+        "latest": "5.1.2600",
+        "latestReleased": null
+      }
+    ],
+    "server": [
+      {
+        "name": "2025",
+        "ends": "2034-11-14",
+        "extendedEnds": null,
+        "latest": "10.0.26100",
+        "latestReleased": null
+      },
+      {
+        "name": "23h2-ac",
+        "ends": "2026-05-12",
+        "extendedEnds": null,
+        "latest": "10.0.25398",
+        "latestReleased": null
+      },
+      {
+        "name": "2022",
+        "ends": "2031-10-14",
+        "extendedEnds": null,
+        "latest": "10.0.20348",
+        "latestReleased": null
+      },
+      {
+        "name": "20h2-sac",
+        "ends": "2022-08-09",
+        "extendedEnds": null,
+        "latest": "10.0.19042",
+        "latestReleased": null
+      },
+      {
+        "name": "2004-sac",
+        "ends": "2021-12-14",
+        "extendedEnds": null,
+        "latest": "10.0.19041",
+        "latestReleased": null
+      },
+      {
+        "name": "1909-sac",
+        "ends": "2021-05-11",
+        "extendedEnds": null,
+        "latest": "10.0.18363",
+        "latestReleased": null
+      },
+      {
+        "name": "1903-sac",
+        "ends": "2020-12-08",
+        "extendedEnds": null,
+        "latest": "10.0.18362",
+        "latestReleased": null
+      },
+      {
+        "name": "1809-sac",
+        "ends": "2020-11-10",
+        "extendedEnds": null,
+        "latest": "10.0.17763",
+        "latestReleased": null
+      },
+      {
+        "name": "2019",
+        "ends": "2029-01-09",
+        "extendedEnds": null,
+        "latest": "10.0.17763",
+        "latestReleased": null
+      },
+      {
+        "name": "1803-sac",
+        "ends": "2019-11-12",
+        "extendedEnds": null,
+        "latest": "10.0.17134",
+        "latestReleased": null
+      },
+      {
+        "name": "1709-sac",
+        "ends": "2019-04-09",
+        "extendedEnds": null,
+        "latest": "10.0.16299",
+        "latestReleased": null
+      },
+      {
+        "name": "2016",
+        "ends": "2027-01-12",
+        "extendedEnds": "2030-01-08",
+        "latest": "10.0.14393",
+        "latestReleased": null
+      },
+      {
+        "name": "2012-r2",
+        "ends": "2023-10-10",
+        "extendedEnds": "2026-10-13",
+        "latest": "6.3.9600",
+        "latestReleased": null
+      },
+      {
+        "name": "2012",
+        "ends": "2023-10-10",
+        "extendedEnds": "2026-10-13",
+        "latest": "6.2.9200",
+        "latestReleased": null
+      },
+      {
+        "name": "2008-r2-sp1",
+        "ends": "2020-01-14",
+        "extendedEnds": "2023-01-10",
+        "latest": "6.1.7601",
+        "latestReleased": null
+      },
+      {
+        "name": "2008-sp2",
+        "ends": "2020-01-14",
+        "extendedEnds": "2023-01-10",
+        "latest": "6.0.6003",
+        "latestReleased": null
+      },
+      {
+        "name": "2003-sp2",
+        "ends": "2015-07-14",
+        "extendedEnds": null,
+        "latest": "5.2.3790",
+        "latestReleased": null
+      },
+      {
+        "name": "2003-sp1",
+        "ends": "2009-04-14",
+        "extendedEnds": null,
+        "latest": "5.2.3790",
+        "latestReleased": null
+      },
+      {
+        "name": "2003",
+        "ends": "2007-04-10",
+        "extendedEnds": null,
+        "latest": "5.2.3790",
+        "latestReleased": null
+      },
+      {
+        "name": "2000",
+        "ends": "2010-07-13",
+        "extendedEnds": null,
+        "latest": "5.0.2195",
+        "latestReleased": null
+      }
+    ],
+    "macos": [
+      {
+        "name": "27",
+        "ends": null,
+        "extendedEnds": null,
+        "latest": "27.3.1",
+        "latestReleased": "2026-12-21"
+      },
+      {
+        "name": "26",
+        "ends": null,
+        "extendedEnds": null,
+        "latest": "26.7.5",
+        "latestReleased": "2026-12-21"
+      },
+      {
+        "name": "15",
+        "ends": null,
+        "extendedEnds": null,
+        "latest": "15.8.5",
+        "latestReleased": "2026-12-21"
+      },
+      {
+        "name": "14",
+        "ends": "2026-09-14",
+        "extendedEnds": null,
+        "latest": "14.8.10",
+        "latestReleased": "2026-12-21"
+      },
+      {
+        "name": "13",
+        "ends": "2025-09-15",
+        "extendedEnds": null,
+        "latest": "13.7.8",
+        "latestReleased": "2025-08-20"
+      },
+      {
+        "name": "12",
+        "ends": "2024-09-16",
+        "extendedEnds": null,
+        "latest": "12.7.6",
+        "latestReleased": "2024-07-29"
+      },
+      {
+        "name": "11",
+        "ends": "2026-02-02",
+        "extendedEnds": null,
+        "latest": "11.7.11",
+        "latestReleased": "2026-02-02"
+      },
+      {
+        "name": "10.15",
+        "ends": "2026-02-02",
+        "extendedEnds": null,
+        "latest": "10.15.8",
+        "latestReleased": "2026-02-02"
+      },
+      {
+        "name": "10.14",
+        "ends": "2021-10-25",
+        "extendedEnds": null,
+        "latest": "10.14.6",
+        "latestReleased": "2019-07-22"
+      },
+      {
+        "name": "10.13",
+        "ends": "2020-12-01",
+        "extendedEnds": null,
+        "latest": "10.13.6",
+        "latestReleased": "2018-07-09"
+      },
+      {
+        "name": "10.12",
+        "ends": "2019-10-01",
+        "extendedEnds": null,
+        "latest": "10.12.6",
+        "latestReleased": "2017-07-19"
+      },
+      {
+        "name": "10.11",
+        "ends": "2018-12-01",
+        "extendedEnds": null,
+        "latest": "10.11.6",
+        "latestReleased": "2016-07-18"
+      },
+      {
+        "name": "10.10",
+        "ends": "2017-08-01",
+        "extendedEnds": null,
+        "latest": "10.10.5",
+        "latestReleased": "2015-08-13"
+      },
+      {
+        "name": "10.9",
+        "ends": "2016-12-01",
+        "extendedEnds": null,
+        "latest": "10.9.5",
+        "latestReleased": "2014-09-17"
+      },
+      {
+        "name": "10.8",
+        "ends": "2015-08-13",
+        "extendedEnds": null,
+        "latest": "10.8.5",
+        "latestReleased": "2013-09-12"
+      },
+      {
+        "name": "10.7",
+        "ends": "2012-10-04",
+        "extendedEnds": null,
+        "latest": "10.7.5",
+        "latestReleased": "2012-09-19"
+      },
+      {
+        "name": "10.6",
+        "ends": "2011-07-25",
+        "extendedEnds": null,
+        "latest": "10.6.8",
+        "latestReleased": "2011-07-25"
+      },
+      {
+        "name": "10.5",
+        "ends": "2009-08-13",
+        "extendedEnds": null,
+        "latest": "10.5.8",
+        "latestReleased": "2009-08-13"
+      },
+      {
+        "name": "10.4",
+        "ends": "2007-11-14",
+        "extendedEnds": null,
+        "latest": "10.4.11",
+        "latestReleased": "2007-11-14"
+      },
+      {
+        "name": "10.3",
+        "ends": "2005-04-15",
+        "extendedEnds": null,
+        "latest": "10.3.9",
+        "latestReleased": "2005-04-15"
+      },
+      {
+        "name": "10.2",
+        "ends": "2003-10-03",
+        "extendedEnds": null,
+        "latest": "10.2.8",
+        "latestReleased": "2003-10-03"
+      },
+      {
+        "name": "10.1",
+        "ends": "2002-06-06",
+        "extendedEnds": null,
+        "latest": "10.1.5",
+        "latestReleased": "2002-06-06"
+      },
+      {
+        "name": "10.0",
+        "ends": "2001-06-22",
+        "extendedEnds": null,
+        "latest": "10.0.4",
+        "latestReleased": "2001-06-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+name=LON-MAC-01
+collected=2026-12-29T09:00:00Z
+version=26.7.5
+person=farah
+administrator=true
+guest=0
+firewall=false
+gatekeeper=true
+autoCheck=1
+autoInstall=1
+autoCritical=1
+xprotect=5400

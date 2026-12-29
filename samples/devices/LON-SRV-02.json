@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "platform": "windows",
+  "name": "LON-SRV-02",
+  "collected": "2026-12-29T09:00:00Z",
+  "elevated": true,
+  "kind": "server",
+  "os": "Microsoft Windows Server 2019 Standard",
+  "edition": "ServerStandard",
+  "build": 17763,
+  "revision": 9487,
+  "firewall": [
+    {
+      "name": "Domain",
+      "enabled": false,
+      "blocksInbound": true
+    },
+    {
+      "name": "Private",
+      "enabled": true,
+      "blocksInbound": true
+    },
+    {
+      "name": "Public",
+      "enabled": true,
+      "blocksInbound": true
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Administrator",
+      "enabled": false,
+      "passwordRequired": true,
+      "guest": false
+    },
+    {
+      "name": "Guest",
+      "enabled": false,
+      "passwordRequired": false,
+      "guest": true
+    }
+  ],
+  "signedIn": null,
+  "lockoutCount": 10,
+  "passwordMin": 12,
+  "pinMin": 6,
+  "autoRun": 255,
+  "malware": [
+    {
+      "name": "Microsoft Defender Antivirus",
+      "running": true,
+      "upToDate": true
+    }
+  ],
+  "updatesOff": false,
+  "remoteDesktop": false,
+  "software": []
+}

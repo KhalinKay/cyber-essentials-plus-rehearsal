@@ -1,0 +1,49 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint and test
+        shell: pwsh
+        run: |
+          Install-Module PSScriptAnalyzer, Pester -Force -Scope CurrentUser
+          $problems = Invoke-ScriptAnalyzer . -Recurse -Settings ./PSScriptAnalyzerSettings.psd1
+          if ($problems) { $problems | Format-Table; exit 1 }
+          Invoke-Pester tests -CI
+  windows:
+    # Runs the collector on a real Windows machine, in the PowerShell that comes with Windows.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        shell: powershell
+        run: |
+          New-Item evidence/devices -ItemType Directory | Out-Null
+          .\Get-WindowsEvidence.ps1 -Path evidence/devices -Verbose
+          Get-Content evidence/devices/*.json | Select-Object -First 90
+      - name: Rehearse
+        shell: pwsh
+        run: |
+          $device = Get-Content evidence/devices/*.json -Raw | ConvertFrom-Json
+          foreach ($name in 'edition', 'build', 'revision', 'firewall', 'accounts', 'lockoutCount', 'passwordMin') { if ($null -eq $device.$name) { throw "$name was not collected." } }
+          ./Start-Rehearsal.ps1 -Path evidence
+          if ($LASTEXITCODE -notin 1, 2) { throw 'A device with unanswered questions must not pass.' }
+          exit 0
+  mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect and rehearse
+        shell: pwsh
+        run: |
+          $null = New-Item evidence/devices -ItemType Directory
+          sudo ./get-mac-evidence.sh evidence/devices
+          Get-Content evidence/devices/*.txt
+          foreach ($name in 'version', 'firewall', 'gatekeeper') { if (-not (Select-String "^$name=." evidence/devices/*.txt)) { throw "$name was not collected." } }
+          ./Start-Rehearsal.ps1 -Path evidence
+          if ($LASTEXITCODE -notin 1, 2) { throw 'A device with unanswered questions must not pass.' }
+          exit 0

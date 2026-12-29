@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "platform": "windows",
+  "name": "LON-LT-05",
+  "collected": "2026-12-29T09:00:00Z",
+  "elevated": true,
+  "kind": "client",
+  "os": "Microsoft Windows 10 Pro",
+  "edition": "Professional",
+  "build": 19045,
+  "revision": 7943,
+  "firewall": [
+    {
+      "name": "Domain",
+      "enabled": true,
+      "blocksInbound": true
+    },
+    {
+      "name": "Private",
+      "enabled": true,
+      "blocksInbound": true
+    },
+    {
+      "name": "Public",
+      "enabled": true,
+      "blocksInbound": true
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Administrator",
+      "enabled": false,
+      "passwordRequired": true,
+      "guest": false
+    },
+    {
+      "name": "Guest",
+      "enabled": false,
+      "passwordRequired": false,
+      "guest": true
+    }
+  ],
+  "signedIn": {
+    "name": "HARBOUR\\ella",
+    "administrator": false,
+    "adminGroups": 0
+  },
+  "lockoutCount": 0,
+  "passwordMin": 8,
+  "pinMin": 6,
+  "autoRun": 255,
+  "malware": [
+    {
+      "name": "Microsoft Defender Antivirus",
+      "running": true,
+      "upToDate": true
+    }
+  ],
+  "updatesOff": false,
+  "remoteDesktop": false,
+  "software": []
+}

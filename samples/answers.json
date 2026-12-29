@@ -1,0 +1,20 @@
+{
+  "scan-outside": {
+    "result": "Pass",
+    "evidence": "Clean scan of 3 addresses, report 2214",
+    "by": "A. Morgan",
+    "date": "2026-12-18"
+  },
+  "malware-email": {
+    "result": "Pass",
+    "evidence": "All 9 test files blocked",
+    "by": "A. Morgan",
+    "date": "2026-12-18"
+  },
+  "router-admin": {
+    "result": "Fail",
+    "evidence": "Office router answers on its public address",
+    "by": "A. Morgan",
+    "date": "2026-12-18"
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "scan-outside",
+    "test": 1,
+    "control": "Firewalls",
+    "source": "T7",
+    "ask": "Did an approved scan of every internet address you use come back clean?",
+    "how": "Ask your certification body for an approved scanner. Include any cloud servers."
+  },
+  {
+    "id": "scan-apps",
+    "test": 2,
+    "control": "Security updates",
+    "source": "R17, T10",
+    "ask": "Did an approved scan find no overdue fixes in other software, such as browsers and Office?",
+    "how": "Scan the sample devices while signed in. This tool only checks the operating system."
+  },
+  {
+    "id": "malware-email",
+    "test": 3,
+    "control": "Malware protection",
+    "source": "T13",
+    "ask": "Were test malware files sent by email blocked?",
+    "how": "Use the test files from your certification body."
+  },
+  {
+    "id": "malware-web",
+    "test": 3,
+    "control": "Malware protection",
+    "source": "T13",
+    "ask": "Were test malware files blocked when downloaded in a browser?",
+    "how": "Use the test files from your certification body."
+  },
+  {
+    "id": "scope",
+    "test": 0,
+    "control": "Scope",
+    "source": "R6, T4",
+    "ask": "Does the scope match your real network, with every cloud service included?",
+    "how": "Write down the scope. Cloud services cannot be left out."
+  },
+  {
+    "id": "byod",
+    "test": 0,
+    "control": "Scope",
+    "source": "R8",
+    "ask": "Are personal phones and laptops that reach work data on your device list?",
+    "how": "List them. Phones used only for calls, texts or MFA apps do not count."
+  },
+  {
+    "id": "router-password",
+    "test": 0,
+    "control": "Firewalls",
+    "source": "R14",
+    "ask": "Does every firewall and router have its own strong password?",
+    "how": "Change any default password, or turn off remote administration."
+  },
+  {
+    "id": "router-admin",
+    "test": 0,
+    "control": "Firewalls",
+    "source": "R14",
+    "ask": "Are firewall and router settings closed to the internet?",
+    "how": "Close them. If you must keep them open, use MFA or a short list of trusted addresses."
+  },
+  {
+    "id": "firewall-rules",
+    "test": 0,
+    "control": "Firewalls",
+    "source": "R14",
+    "ask": "Is every inbound firewall rule approved, written down and still needed?",
+    "how": "Review the rules and remove old ones."
+  },
+  {
+    "id": "unused-software",
+    "test": 0,
+    "control": "Secure configuration",
+    "source": "R16",
+    "ask": "Has software and any service nobody uses been removed?",
+    "how": "Use the software list in each device file as a starting point."
+  },
+  {
+    "id": "joiners-leavers",
+    "test": 0,
+    "control": "User access",
+    "source": "R20",
+    "ask": "Is there a process to approve new accounts and remove leavers?",
+    "how": "Write it down, and check recent leavers were removed."
+  },
+  {
+    "id": "admin-use",
+    "test": 0,
+    "control": "User access",
+    "source": "R20",
+    "ask": "Are admin accounts kept away from email and web browsing?",
+    "how": "Remove mailboxes from admin accounts."
+  },
+  {
+    "id": "password-help",
+    "test": 0,
+    "control": "User access",
+    "source": "R22",
+    "ask": "Do staff get help choosing unique passwords, and is there a plan if one leaks?",
+    "how": "Offer a password manager. Do not force regular changes or complexity rules."
+  },
+  {
+    "id": "phones",
+    "test": 0,
+    "control": "Security updates",
+    "source": "R17",
+    "ask": "Are work phones and tablets supported, up to date and locked?",
+    "how": "Check them in your device management tool."
+  }
+]
